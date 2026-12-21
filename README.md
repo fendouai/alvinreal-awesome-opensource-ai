@@ -1080,6 +1080,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Open-source benchmark for evaluating browser AI agents on everyday online tasks across live production websites in isolated containers, recording five layers of execution evidence for replay and scoring. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/TIGER-AI-Lab/ClawBench?style=social)
 - [Agent Duel](https://github.com/bottomless/agent-duel) - Desktop app for blind head-to-head coding-agent battles in parallel git worktrees on your own repository, feeding a public Elo, cost, and latency leaderboard via its hosted cloud or running locally without sign-in in BYOK mode. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/bottomless/agent-duel?style=social)
 
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A tutoring-agent permission registry and scripted behavior benchmark with code-based checks and a no-network mock runner; real-model runs need API keys. ![GitHub stars](https://img.shields.io/github/stars/lynote-ai/ai-study-agent?style=social)
 #### Evaluation Frameworks
 
 - [DeepEval](https://github.com/confident-ai/deepeval) - The "Pytest for LLMs". ![GitHub stars](https://img.shields.io/github/stars/confident-ai/deepeval?style=social)
